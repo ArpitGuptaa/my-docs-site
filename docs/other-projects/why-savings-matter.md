@@ -7,9 +7,9 @@ hidden: false
 
 # Value of savings (self-created article)
 
-Savings are not only about setting aside money for the future. For a middle-class family in India, savings provide financial security, stability during emergencies, support for long-term goals, and peace of mind. Rising inflation, healthcare costs, education expenses, and uncertain economic conditions make savings an essential part of financial planning.
+Savings aren't only about setting aside money for the future. For a middle-class family in India, savings provide financial security, stability during emergencies, support for long-term goals, and peace of mind. Rising inflation, healthcare costs, education expenses, and uncertain economic conditions make savings an essential part of financial planning.
 
-Savings are the foundation of financial stability for the Indian middle class. A disciplined approach toward budgeting, controlled spending, and long-term investing can help families handle emergencies, achieve financial goals, and reduce future stress. Even modest monthly savings can grow significantly through consistency and compounding. The goal is not only to save money but also to create long-term financial security and independence.
+Savings are the foundation of financial stability for the Indian middle class. A disciplined approach toward budgeting, controlled spending, and long-term investing can help families handle emergencies, achieve financial goals, and reduce future stress. Even modest monthly savings can grow significantly through consistency and compounding. The goal isn't only to save money but also to create long-term financial security and independence.
 
 Middle-class families often live within fixed or limited income ranges. A single unexpected expense, such as medical treatment, job loss, or school fees, can disturb the household budget significantly.
 
@@ -83,7 +83,7 @@ Learn more at the [Employees' Provident Fund organization (EPFO)](https://www.ep
 
 Smart savings begin with disciplined financial habits. Families should save a portion of their income before spending on non-essential items and maintain a monthly budget to track expenses effectively. Budgeting helps control unnecessary spending and gradually increases financial stability over time.
 
-It is also important to maintain an emergency fund equal to 6 to 12 months of household expenses and avoid high-interest debt such as credit card balances and personal loans. Responsible borrowing, lower EMI obligations, and consistent investing help families build long-term financial security and reduce financial stress.
+It's also important to maintain an emergency fund equal to 6 to 12 months of household expenses and avoid high-interest debt such as credit card balances and personal loans. Responsible borrowing, lower EMI obligations, and consistent investing help families build long-term financial security and reduce financial stress.
 
 # Recommended budget allocation for middle-class families
 
