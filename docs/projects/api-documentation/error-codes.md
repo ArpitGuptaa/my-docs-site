@@ -30,10 +30,10 @@ An unsuccessful request returns an HTTP status and an error object.
 | --- | --- | --- |
 | `400 Bad Request` | The request is malformed or contains an unsupported value. | Correct the request before retrying. |
 | `401 Unauthorized` | Authentication failed. | Verify the access token and authorization header. |
-| `402 Payment Required` | The payment attempt was declined or could not be completed. | Review the error code and request another payment method when appropriate. |
-| `404 Not Found` | The requested resource does not exist. | Verify the resource identifier. |
+| `402 Payment Required` | The payment attempt was declined or couldn't be completed. | Review the error code and request another payment method when appropriate. |
+| `404 Not Found` | The requested resource doesn't exist. | Verify the resource identifier. |
 | `409 Conflict` | The request conflicts with the current resource state or idempotency record. | Retrieve the current resource and resolve the conflict. |
-| `422 Unprocessable Content` | The request is valid JSON but cannot be processed in the current state. | Review the resource state and business rules. |
+| `422 Unprocessable Content` | The request is valid JSON but can't be processed in the current state. | Review the resource state and business rules. |
 | `429 Too Many Requests` | The client exceeded a request limit. | Wait before retrying and follow the API retry guidance. |
 | `500 Internal Server Error` | The service encountered an unexpected error. | Retry only when the operation is safe to repeat. |
 | `503 Service Unavailable` | The service is temporarily unavailable. | Retry with backoff. |
@@ -45,15 +45,15 @@ An unsuccessful request returns an HTTP status and an error object.
 | `invalid_request` | `400` | A required field is missing or invalid. |
 | `authentication_failed` | `401` | The credential is missing, expired, or invalid. |
 | `payment_declined` | `402` | The payment method was declined. |
-| `charge_not_found` | `404` | The charge ID could not be found. |
+| `charge_not_found` | `404` | The charge ID couldn't be found. |
 | `idempotency_conflict` | `409` | An idempotency key was reused with different request data. |
-| `invalid_charge_state` | `409` | The requested operation is not valid for the current charge state. |
+| `invalid_charge_state` | `409` | The requested operation isn't valid for the current charge state. |
 | `authorization_expired` | `422` | The authorization expired before capture. |
 | `rate_limit_exceeded` | `429` | The client exceeded its request limit. |
 | `service_error` | `500` | An unexpected service error occurred. |
 
 ## Document retry behavior
 
-Do not instruct developers to retry every failure. Validation and authentication errors normally require a request change. Temporary service failures can support retries with exponential backoff. For operations that can create duplicate financial actions, document idempotency requirements together with retry guidance.
+Don't instruct developers to retry every failure. Validation and authentication errors normally require a request change. Temporary service failures can support retries with exponential backoff. For operations that can create duplicate financial actions, document idempotency requirements together with retry guidance.
 
 See [Create a charge](create-charge.md) and [Capture a charge](capture-charge.md) for endpoint-level examples.

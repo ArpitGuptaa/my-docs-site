@@ -4,13 +4,13 @@ This project demonstrates how I structure developer documentation so that refere
 
 ## Content model
 
-- **Overview** — what the API does and who should use it.
-- **Get started** — base URL, authentication, first request, and first response.
-- **Concepts** — resource models, lifecycle, identifiers, pagination, tokenization, and idempotency.
-- **Tutorials** — complete developer tasks and integration flows.
-- **API reference** — endpoint-level contract details.
-- **Errors** — status codes, error objects, causes, and recovery guidance.
-- **Webhooks** — event catalog, signatures, retries, and testing.
+- **Overview**: what the API does and who should use it.
+- **Get started**: base URL, authentication, first request, and first response.
+- **Concepts**:resource models, lifecycle, identifiers, pagination, tokenization, and idempotency.
+- **Tutorials**:complete developer tasks and integration flows.
+- **API reference**:endpoint-level contract details.
+- **Errors**:status codes, error objects, causes, and recovery guidance.
+- **Webhooks**:event catalog, signatures, retries, and testing.
 
 ## Payment API portfolio samples
 
