@@ -83,7 +83,7 @@ Learn more at the [Employees' Provident Fund Organization (EPFO)](https://www.ep
 
 Smart savings begin with disciplined financial habits. Families should save a portion of their income before spending on non-essential items and maintain a monthly budget to track expenses effectively. Budgeting helps control unnecessary spending and gradually increases financial stability over time.
 
-It is also important to maintain an emergency fund equal to 6 to 12 months of household expenses and avoid high-interest debt such as credit card balances and personal loans. Responsible borrowing, lower EMI obligations, and consistent investing help families build long-term financial security and reduce financial stress.
+It's also important to maintain an emergency fund equal to 6 to 12 months of household expenses and avoid high-interest debt such as credit card balances and personal loans. Responsible borrowing, lower EMI obligations, and consistent investing help families build long-term financial security and reduce financial stress.
 
 # Recommended budget allocation for middle-class families
 

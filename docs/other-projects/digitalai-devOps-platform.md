@@ -9,7 +9,7 @@ hidden: true
 
 This guide explains the architecture, prerequisites, deployment options, configuration requirements, and validation steps for a successful deployment.
 
-# What is the Digital.ai DevOps Platform?
+# What's the Digital.ai DevOps Platform?
 
 The Digital.ai DevOps platform helps teams automate software delivery across cloud and on-premises environments.
 
@@ -223,7 +223,7 @@ To continue deployment, set:
 AcceptEula = yes
 ```
 
-**Warning**: The deployment fails if this value is not provided.
+**Warning**: The deployment fails if this value isn't provided.
 
 
 # Validate the Deployment
