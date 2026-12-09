@@ -1,6 +1,6 @@
 # Create a charge
 
-This self-authored example demonstrates how I document a payment API endpoint. The API, host name, credentials, identifiers, and payloads are fictional and are not tied to a specific payment provider.
+This self-authored example demonstrates how I document a payment API endpoint. The API, host name, credentials, identifiers, and payloads are fictional and aren't tied to a specific payment provider.
 
 ## Create a charge
 
@@ -66,7 +66,7 @@ Store the returned charge ID. You need it to retrieve, capture, refund, or recon
 | --- | --- | --- | --- |
 | `400` | `invalid_request` | One or more request fields are invalid. | Correct the request and submit it again. |
 | `401` | `authentication_failed` | The access token is missing or invalid. | Verify the credential and authorization header. |
-| `402` | `payment_declined` | The payment could not be authorized. | Ask the customer to use another payment method. |
+| `402` | `payment_declined` | The payment couldn't be authorized. | Ask the customer to use another payment method. |
 | `409` | `idempotency_conflict` | The idempotency key was reused with different request data. | Use the original request data or create a new key. |
 | `429` | `rate_limit_exceeded` | The request rate exceeded the allowed limit. | Retry after the interval returned by the API. |
 

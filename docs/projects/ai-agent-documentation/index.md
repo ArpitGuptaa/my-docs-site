@@ -1,6 +1,6 @@
 # AI agent documentation suite
 
-This project demonstrates the information architecture for a fictional agent orchestration platform named **AgentFlow**. It is designed as a portfolio example of product and developer documentation, not as documentation for an employer product.
+This project demonstrates the information architecture for a fictional agent orchestration platform named **AgentFlow**. It's designed as a portfolio example of product and developer documentation, not as documentation for an employer product.
 
 ## Documentation model
 

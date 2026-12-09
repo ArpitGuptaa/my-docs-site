@@ -1,6 +1,6 @@
 # Capture a charge
 
-This self-authored example demonstrates a delayed-capture payment flow with fictional API data. It is not tied to a specific payment provider.
+This self-authored example demonstrates a delayed-capture payment flow with fictional API data. It isn't tied to a specific payment provider.
 
 ## Capture an authorized charge
 
@@ -52,7 +52,7 @@ A successful capture returns `200 OK`.
 
 ## Validate the charge state
 
-Capture only a charge that is in an authorized state. An API can reject a capture when the authorization has expired, the charge was already captured, or the requested capture amount exceeds the available authorized amount.
+Capture only a charge that's in an authorized state. An API can reject a capture when the authorization has expired, the charge was already captured, or the requested capture amount exceeds the available authorized amount.
 
 ## Handle common responses
 
@@ -60,8 +60,8 @@ Capture only a charge that is in an authorized state. An API can reject a captur
 | --- | --- | --- | --- |
 | `400` | `invalid_capture_amount` | The requested amount is invalid. | Verify the authorized and previously captured amounts. |
 | `401` | `authentication_failed` | Authentication failed. | Verify the access token. |
-| `404` | `charge_not_found` | The specified charge does not exist. | Verify the charge ID. |
-| `409` | `invalid_charge_state` | The charge cannot be captured in its current state. | Retrieve the charge and review its status. |
+| `404` | `charge_not_found` | The specified charge doesn't exist. | Verify the charge ID. |
+| `409` | `invalid_charge_state` | The charge can't be captured in its current state. | Retrieve the charge and review its status. |
 | `422` | `authorization_expired` | The authorization is no longer valid. | Create a new authorization before attempting capture. |
 
 See [Create a charge](create-charge.md) for the authorization request and [Error codes](error-codes.md) for the complete error format.

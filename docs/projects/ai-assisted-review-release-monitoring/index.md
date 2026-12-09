@@ -3,7 +3,7 @@
 This personal pilot explores how AI and repository automation can help technical writers review documentation changes and identify release-related documentation work. It covers three related workflows: a documentation reviewer, a minor-release watcher, and a major-release watcher.
 
 !!! note "Project status"
-    Treat this as a personal pilot that is being configured and validated. Describe contributions as adapting, implementing, testing, or extending the supplied workflows. Claim integrations such as automated issue creation, GitHub Actions deployment, or Slack notifications only after they have been demonstrated in a test repository.
+    Treat this as a personal pilot that's being configured and validated. Describe contributions as adapting, implementing, testing, or extending the supplied workflows. Claim integrations such as automated issue creation, GitHub Actions deployment, or Slack notifications only after they have been demonstrated in a test repository.
 
 ## Problem
 
@@ -47,6 +47,6 @@ Documentation updates can be missed when product changes move through pull reque
 
 ## Portfolio evidence
 
-As implementation progresses, useful evidence includes an annotated architecture and runbook, a test matrix, sample before-and-after reviews, a trace from a source pull request to a confirmed documentation gap, and measured pilot results. Do not report business impact or percentage improvements until they have been measured.
+As implementation progresses, useful evidence includes an annotated architecture and runbook, a test matrix, sample before-and-after reviews, a trace from a source pull request to a confirmed documentation gap, and measured pilot results. Don't report business impact or percentage improvements until they have been measured.
 
 [Projects overview](../index.md){ .cta .secondary }
