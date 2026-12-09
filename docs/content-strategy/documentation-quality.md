@@ -35,9 +35,9 @@ Documentation quality combines technical review, editorial judgment, visual insp
 | Review parameter | Check |
 | --- | --- |
 | Image relevance | Preview each image and confirm that it supports the user's task. |
-| Image links | Verify that image references render and are not broken. |
+| Image links | Verify that image references render and aren't broken. |
 | File names | Use meaningful file names that comply with the repository naming convention. |
-| Image volume | Remove images that do not add information. |
+| Image volume | Remove images that don't add information. |
 | Image size | Check dimensions and rendered readability. |
 | UI currency | Update affected screenshots when a feature changes shared navigation or other visible UI. |
 | Sensitive data | Mask personal, customer, credential, and other sensitive information in images. |
@@ -59,7 +59,7 @@ Documentation quality combines technical review, editorial judgment, visual insp
 
 Before publication, confirm that the content passes the checks configured for the repository. These can include Vale, CSpell, Markdown validation, link checking, and a strict MkDocs build.
 
-Automated checks support editorial review; they do not replace technical verification or human judgment.
+Automated checks support editorial review; they don't replace technical verification or human judgment.
 
 ## Complete the final review
 

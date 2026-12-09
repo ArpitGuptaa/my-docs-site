@@ -1,6 +1,6 @@
 # Documentation Quality Test Fixture
 
-> **Test data:** This page intentionally contains defects. Do not publish it as product documentation.
+> **Test data:** This page intentionally contains defects. Don't publish it as product documentation.
 
 ## Purpose
 
@@ -43,7 +43,7 @@ To learn more about retries, see [Retry behavior](#retry-behaviour).
 ## Additional checks
 
 - Use the **Start now!!!** button to begin.
-- The user should not enter their password in plain text.
+- The user shouldn't enter their password in plain text.
 - We support JSON, YAML, and XML, etc.
 - This feature is generally available (GA) in all regions.
 

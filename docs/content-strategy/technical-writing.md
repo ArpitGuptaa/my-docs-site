@@ -29,7 +29,7 @@ Good documentation helps a specific audience understand a product or complete a 
 ## Use images with purpose
 
 - Add a screenshot when it helps users identify a control, state, or result.
-- Do not repeat in prose what is already obvious in a screenshot.
+- Don't repeat in prose what's already obvious in a screenshot.
 - Use meaningful lowercase file names that follow the repository naming convention.
 - Check image size, relevance, links, and rendered output before publication.
 - Update affected screenshots when a user-interface change makes existing images inaccurate.

@@ -27,4 +27,4 @@ The certificate was provided as part of this portfolio review. The external cred
 - Introduction to ChatGPT and Generative AI
 - Agentic AI Workflow
 
-Certificate links for the additional training items aren't listed because source credential URLs were not provided.
+Certificate links for the additional training items aren't listed because source credential URLs weren't provided.
