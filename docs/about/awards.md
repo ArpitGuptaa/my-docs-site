@@ -9,4 +9,4 @@ Recognition received across technical writing roles for individual contribution,
 <div class="portfolio-card"><span class="label">Team</span><h3>Most Valuable Performer</h3><p>Team performance recognition.</p></div>
 </div>
 
-Award dates and employer-specific details are intentionally omitted where they are not required to demonstrate the portfolio skill set.
+Award dates and employer-specific details are intentionally omitted where they aren't required to demonstrate the portfolio skill set.

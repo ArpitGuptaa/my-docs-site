@@ -16,15 +16,15 @@ Completed training titled **Certified Business Analysis Professional (CBAP)**. T
 
 **Certificate ID:** `UC-0180a7a0-d080-4fd7-8100-9a6e0b35f960`
 
-The certificate was provided as part of this portfolio review. The external credential page is not linked here because the provider blocks automated link validation, which would cause the documentation quality workflow to fail.
+The certificate was provided as part of this portfolio review. The external credential page isn't linked here because the provider blocks automated link validation, which would cause the documentation quality workflow to fail.
 
 ## Additional certifications and training
 
 - GitHub for Technical Writers
 - The Art of API Documentation
 - Advanced Technical Writing
-- Prompt Engineering — AI Tools
+- Prompt Engineering—AI Tools
 - Introduction to ChatGPT and Generative AI
 - Agentic AI Workflow
 
-Certificate links for the additional training items are not listed because source credential URLs were not provided.
+Certificate links for the additional training items aren't listed because source credential URLs were not provided.

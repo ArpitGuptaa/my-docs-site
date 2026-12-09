@@ -15,6 +15,6 @@ Technical writing often begins before drafting. Requirements can be incomplete, 
 
 ## Hypotheses
 
-When the cause of a problem is not confirmed, use hypotheses to organize investigation rather than jumping to a solution. A useful hypothesis is specific enough to test and identifies the evidence that would support or reject it.
+When the cause of a problem isn't confirmed, use hypotheses to organize investigation rather than jumping to a solution. A useful hypothesis is specific enough to test and identifies the evidence that would support or reject it.
 
 This approach improves documentation discovery work because it prevents early assumptions from becoming published instructions.
